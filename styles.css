@@ -1,0 +1,34 @@
+/* ==========================================================
+   FOTO INLINE (menyesuaikan posisi di narasi)
+   ========================================================== */
+figure { margin: 0; }
+
+/* Foto tunggal di tengah narasi (foto 2, 3, 4) */
+.inline-foto {
+  margin: 36px 0;
+}
+.inline-foto .photo-frame {
+  aspect-ratio: 16 / 9;
+}
+
+/* Dua foto berdampingan (foto 5 dan 6) */
+.foto-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 28px 0 8px;
+}
+.foto-pair .photo-frame {
+  aspect-ratio: 4 / 3;
+}
+
+/* Foto di dalam langkah penanganan (sejajar teks) */
+.steps .inline-foto,
+.steps .foto-pair {
+  margin-right: 0;
+}
+
+@media (max-width: 560px) {
+  .foto-pair { grid-template-columns: 1fr; }
+  .inline-foto { margin: 28px 0; }
+}
